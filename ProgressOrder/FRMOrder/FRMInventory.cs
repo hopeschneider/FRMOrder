@@ -8,6 +8,12 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+/// <summary>
+/// This form is designed to manage an inventory of ingredients used to create products. 
+/// It displays the current inventory levels of each ingredient and allows the user to view the available quantities. 
+/// The form is part of the FRMOrder application, which handles addeding new product information and order processing.
+/// </summary>
+
 namespace FRMOrder
 {
     public partial class FRMInventory : Form
@@ -16,6 +22,8 @@ namespace FRMOrder
         {
             InitializeComponent();
         }
+
+        #region Inventory Display Methods
 
         /// <summary>
         /// This clears the listbox before displaying anything.
@@ -48,9 +56,20 @@ namespace FRMOrder
             DisplayInventory();
         }
 
+        #endregion
+
+        #region Close Button Method
+
+        /// <summary>
+        /// This button closes the form. 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void BTNClose_Click(object sender, EventArgs e)
         {
             Close();
         }
+
+        #endregion
     }
 }
