@@ -36,29 +36,29 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(518, 72);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(388, 58);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(201, 25);
+            this.label1.Size = new System.Drawing.Size(150, 20);
             this.label1.TabIndex = 0;
             this.label1.Text = "Ingredient Inventory";
             // 
             // LBXInventory
             // 
+            this.LBXInventory.Font = new System.Drawing.Font("Consolas", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LBXInventory.FormattingEnabled = true;
-            this.LBXInventory.ItemHeight = 25;
-            this.LBXInventory.Location = new System.Drawing.Point(382, 138);
-            this.LBXInventory.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.LBXInventory.ItemHeight = 19;
+            this.LBXInventory.Location = new System.Drawing.Point(286, 110);
+            this.LBXInventory.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.LBXInventory.Name = "LBXInventory";
-            this.LBXInventory.Size = new System.Drawing.Size(460, 404);
+            this.LBXInventory.Size = new System.Drawing.Size(346, 308);
             this.LBXInventory.TabIndex = 1;
             // 
             // BTNClose
             // 
-            this.BTNClose.Location = new System.Drawing.Point(558, 597);
-            this.BTNClose.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.BTNClose.Location = new System.Drawing.Point(418, 478);
+            this.BTNClose.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.BTNClose.Name = "BTNClose";
-            this.BTNClose.Size = new System.Drawing.Size(144, 67);
+            this.BTNClose.Size = new System.Drawing.Size(108, 54);
             this.BTNClose.TabIndex = 3;
             this.BTNClose.Text = "Close";
             this.BTNClose.UseVisualStyleBackColor = true;
@@ -66,14 +66,14 @@
             // 
             // FRMInventory
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1200, 703);
+            this.ClientSize = new System.Drawing.Size(900, 562);
             this.Controls.Add(this.BTNClose);
             this.Controls.Add(this.LBXInventory);
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.MaximizeBox = false;
             this.Name = "FRMInventory";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;

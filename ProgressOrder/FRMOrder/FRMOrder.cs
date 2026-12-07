@@ -109,22 +109,6 @@ namespace FRMOrder
                 return;
             }
 
-            // Checks if the order contains any items
-            if (lstProductIndexes.Count == 0)
-            {
-                MessageBox.Show("Please add at least one item to your order.",
-                                "Order Error");
-                return;
-            }
-
-            // Checks available inventory before processing
-            if (!InventoryData.HasEnoughInventoryForOrder(
-                lstProductIndexes, lstQuantities))
-            {
-                MessageBox.Show("Not enough ingredients are available.",
-                                "Inventory Error");
-                return;
-            }
 
             // Deducts ingredients for every item in the order
             for (int i = 0; i < lstProductIndexes.Count; i++)
@@ -134,8 +118,7 @@ namespace FRMOrder
             }
 
             // Displays order confirmation
-            MessageBox.Show("Your order has been processed successfully!",
-                            "Order Confirmation", MessageBoxButtons.OK);
+            MessageBox.Show("Your order has been processed successfully!", "Order Confirmation", MessageBoxButtons.OK);
 
             // Resets the form for the next order
             ClearForm();
@@ -564,6 +547,18 @@ namespace FRMOrder
             TXTPhoneNumber.Text = "9791234567";
         }
 
+        #endregion
+
+
+        #region View Vendors
+        /// <summary>
+        /// Opens the vendor management form.
+        /// </summary>
+        private void BTNViewVendors_Click(object sender, EventArgs e)
+        {
+            FRMVendor frmVendor = new FRMVendor();
+            frmVendor.ShowDialog(this);
+        }
         #endregion
     }
 }

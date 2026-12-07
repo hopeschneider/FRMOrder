@@ -51,24 +51,33 @@
     <Compile Include="FRMInventory.cs">
       <SubType>Form</SubType>
     </Compile>
-	  <Compile Include="FRMInventory.Designer.cs">
-		  <DependentUpon>FRMInventory.cs</DependentUpon>
-	  </Compile>
+    <Compile Include="FRMInventory.Designer.cs">
+      <DependentUpon>FRMInventory.cs</DependentUpon>
+    </Compile>
     <Compile Include="FRMOrder.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="FRMOrder.Designer.cs">
       <DependentUpon>FRMOrder.cs</DependentUpon>
     </Compile>
+    <Compile Include="FRMVendor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRMVendor.Designer.cs">
+      <DependentUpon>FRMVendor.cs</DependentUpon>
+    </Compile>
     <Compile Include="InventoryData.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Validator.cs" />
-	  <EmbeddedResource Include="FRMInventory.resx">
-		  <DependentUpon>FRMInventory.cs</DependentUpon>
-	  </EmbeddedResource>
+    <EmbeddedResource Include="FRMInventory.resx">
+      <DependentUpon>FRMInventory.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FRMOrder.resx">
       <DependentUpon>FRMOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRMVendor.resx">
+      <DependentUpon>FRMVendor.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

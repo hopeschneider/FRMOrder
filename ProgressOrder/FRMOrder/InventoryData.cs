@@ -4,10 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-//PURPOSE: This class 
-//INPUT: 
-//PROCESS: 
-//OUTPUT: 
+// PURPOSE: Stores and manages ingredient inventory.
+// INPUT: Selected product index and order quantity.
+// PROCESS: Calculates and deducts ingredients used in each order.
+// OUTPUT: Updated ingredient inventory quantities.
 //HONOR CODE: “On my honor, as an Aggie, I have neither given
 // nor received unauthorized aid on this academic
 // work.”
@@ -19,7 +19,7 @@ namespace FRMOrder
     /// </summary>
     internal class InventoryData
     {
-        // Ingredient names
+        #region Inventory Arrays
         public static string[] strIngredientNames =
             {
                 "Dye", "Hardware", "Felt Lining", "Pigment",
@@ -50,7 +50,9 @@ namespace FRMOrder
                 { 5m, 0m, 0m, 0m, 0m, 20m }
                 };
 
+        #endregion
 
+        #region Inventory Methods
         /// <summary>
         /// Deducts ingredients from inventory based on the
         /// selected product and quantity ordered.
@@ -67,69 +69,8 @@ namespace FRMOrder
                 decIngredientInventories[i] -= decAmountNeeded;
             }
         }
+        #endregion
 
-
-        /// <summary>
-        /// Checks if enough ingredients are available
-        /// to make the selected product quantity.
-        /// </summary>
-        public static bool HasEnoughInventory(int intProductIndex, int intQuantity)
-        {
-            // Loops through all 11 ingredients
-            for (int i = 0; i < strIngredientNames.Length; i++)
-            {
-                // Calculates how much of each ingredient is needed
-                decimal decAmountNeeded = decProductRecipes[i, intProductIndex] * intQuantity;
-
-                // Checks if enough inventory is available
-                if (decAmountNeeded > decIngredientInventories[i])
-                {
-                    return false;
-                }
-            }
-
-            // Returns true if all ingredients are available
-            return true;
-        }
-
-
-        /// <summary>
-        /// Checks whether enough ingredients are available
-        /// for every item in the order combined.
-        /// </summary>
-        public static bool HasEnoughInventoryForOrder(
-            List<int> lstProductIndexes,
-            List<int> lstQuantities)
-        {
-            // Stores the total amount needed for each ingredient
-            decimal[] decTotalNeeded =
-                new decimal[strIngredientNames.Length];
-
-            // Loops through every product in the order
-            for (int i = 0; i < lstProductIndexes.Count; i++)
-            {
-                int intProductIndex = lstProductIndexes[i];
-                int intQuantity = lstQuantities[i];
-
-                // Calculates the ingredients needed for each product
-                for (int j = 0; j < strIngredientNames.Length; j++)
-                {
-                    decTotalNeeded[j] +=
-                        decProductRecipes[j, intProductIndex] * intQuantity;
-                }
-            }
-
-            // Checks total requirements against available inventory
-            for (int i = 0; i < strIngredientNames.Length; i++)
-            {
-                if (decTotalNeeded[i] > decIngredientInventories[i])
-                {
-                    return false;
-                }
-            }
-
-            return true;
-        }
 
 
     }
