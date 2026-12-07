@@ -63,3 +63,16 @@ C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\bin\Deb
 C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.exe.config
 C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.exe
 C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.pdb
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\bin\Debug\Vendors.xml
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.exe.config
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.exe
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.pdb
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.csproj.AssemblyReference.cache
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.FRMInventory.resources
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.FRMOrder.resources
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.FRMVendor.resources
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.Properties.Resources.resources
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.csproj.GenerateResource.cache
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.csproj.CoreCompileInputs.cache
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.exe
+C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.pdb

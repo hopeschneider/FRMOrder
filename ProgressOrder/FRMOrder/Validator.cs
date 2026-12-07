@@ -61,6 +61,22 @@ namespace FRMOrder
         }
 
         /// <summary>
+        /// Checks if the Sales YTD is a valid decimal number.
+        /// </summary>
+        /// <param name="strSalesYTD"></param>
+        /// <returns></returns>
+        public static string IsValidSalesYTD(string strSalesYTD)
+        {
+            string strMessage = "";
+            //Checks if the sales YTD is a decimal
+            if (!decimal.TryParse(strSalesYTD, out decimal decSalesYTD))
+            {
+                strMessage += "Sales YTD must be a valid number.\n";
+            }
+
+            return strMessage;
+        }
+        /// <summary>
         /// Checks if the ZIP code contains exactly 5 digits.
         /// </summary>
         public static string IsValidZipCode(string strZipCode)
