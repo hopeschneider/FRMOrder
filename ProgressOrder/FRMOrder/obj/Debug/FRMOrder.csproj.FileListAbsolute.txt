@@ -76,3 +76,5 @@ C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FR
 C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.csproj.CoreCompileInputs.cache
 C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.exe
 C:\Users\Hope\source\repos\FRMOrder\Coding Proj 3\coding proj 3\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.pdb
+C:\Users\andpe\TAMU\Fall2026\ISTM250\Project2\ProgressOrder\FRMOrder\bin\Debug\Vendors.xml
+C:\Users\andpe\TAMU\Fall2026\ISTM250\Project2\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.FRMVendor.resources

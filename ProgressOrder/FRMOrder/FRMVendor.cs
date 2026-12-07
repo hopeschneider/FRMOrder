@@ -10,6 +10,22 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using CopperCrafts;
 
+//FORM: FRMVendor.cs
+//PURPOSE: This form is designed to manage the vendor dialog form for Copperleaf Crafts,
+// which allows users to view and edit vendor details (contact information and payment history).
+//INPUT: Vendor information from textboxes (TXTVendor, TXTAddress, TXTCity, TXTState, TXTZip,
+// TXTPhoneNumber, TXTSalesYTD, TXTSalesRep, TXTComment), and default discount selections from CBXDiscount.
+//PROCESS: Load vendor records from Vedors.xml by way of the VendorDB.cs class, validates data modifications
+// using Validator.cs, tracks unsaved changes, and saves updates back to the XML file.
+// Then user can decided to save changes or move between vendors: 
+// BTNNextVendor_Click, BTNPrevVendor_Click, BTNSave_Click, BTNClose_Click. 
+//OUTPUT: 1. Displays vendor information in textboxes and comboboxes for editing.
+//        2. Saves updated vendor information to Vendors.xml when the user clicks the Save button.
+//        3. Validation error messages or unsaved data prompts are displayed in message boxes when necessary.
+//HONOR CODE: “On my honor, as an Aggie, I have neither given
+// nor received unauthorized aid on this academic
+// work.”
+
 namespace FRMOrder
 {
     public partial class FRMVendor : Form
@@ -24,6 +40,8 @@ namespace FRMOrder
 
         //Keeps track of the selected vendor 
         int intVendorIndex = 0;
+
+        #region Form Initialization and Display
 
         /// <summary>
         /// Loads  the vendor information when the form is opened.
@@ -59,6 +77,15 @@ namespace FRMOrder
 
         }
 
+        #endregion
+
+        #region Data Validation
+
+        /// <summary>
+        /// This method validates all required vendor information 
+        /// and displays a message box if any validation errors are found.
+        /// </summary>
+        /// <returns></returns>
         private bool IsValidData()
         {
             string strMessage = "";
@@ -86,6 +113,10 @@ namespace FRMOrder
             }
             return true;
         }
+
+        #endregion
+
+        #region Record Navigation
 
         /// <summary>
         /// Displays the next vendor in the list when the Next Vendor button is clicked.
@@ -134,6 +165,10 @@ namespace FRMOrder
                 DisplayVendor();
             }
         }
+
+        #endregion
+
+        #region Save and Unsaved Changes
 
         /// <summary>
         /// Validates and saves the vendor information.
@@ -230,6 +265,10 @@ namespace FRMOrder
                 return true; //Changes saved
             }
 
+        #endregion
+
+        #region Close Button
+
         /// <summary>
         /// This closed the form when the Close button is clicked.
         /// </summary>
@@ -239,7 +278,9 @@ namespace FRMOrder
         {
             Close(); //Closes the form
         }
+
+        #endregion
     }
 
-    }
+}
 

@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 // INPUT: Selected product index and order quantity.
 // PROCESS: Calculates and deducts ingredients used in each order.
 // OUTPUT: Updated ingredient inventory quantities.
-//HONOR CODE: “On my honor, as an Aggie, I have neither given
+// HONOR CODE: “On my honor, as an Aggie, I have neither given
 // nor received unauthorized aid on this academic
 // work.”
 

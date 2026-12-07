@@ -8,11 +8,14 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-/// <summary>
-/// This form is designed to manage an inventory of ingredients used to create products. 
-/// It displays the current inventory levels of each ingredient and allows the user to view the available quantities. 
-/// The form is part of the FRMOrder application, which handles adding new product information and order processing.
-/// </summary>
+// FORM: FRMInventory.cs
+// PURPOSE: This form is designed to manage an inventory of ingredients used to create products. 
+// It displays the current inventory levels of each ingredient and allows the user to view the available quantities. 
+// The form is part of the FRMOrder application, which handles adding new product information and order processing.
+// INPUT: Ingredient names and quantities loaded from the InventoryData.cs class. 
+// PROCESS: DisplayInventory(), FRMInventory_Load, and BTNClose_Click
+// OUTPUT: Fromatted list of ingredients and their available quantities displayed in the ListBox control.
+// HONORCODE: “On my honor, as an Aggie, I have neither given nor received unauthorized aid on this academic work.”
 
 namespace FRMOrder
 {
