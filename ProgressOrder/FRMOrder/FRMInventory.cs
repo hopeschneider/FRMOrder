@@ -11,7 +11,7 @@ using System.Windows.Forms;
 /// <summary>
 /// This form is designed to manage an inventory of ingredients used to create products. 
 /// It displays the current inventory levels of each ingredient and allows the user to view the available quantities. 
-/// The form is part of the FRMOrder application, which handles addeding new product information and order processing.
+/// The form is part of the FRMOrder application, which handles adding new product information and order processing.
 /// </summary>
 
 namespace FRMOrder
