@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Vendors>
+  <Vendor>
+    <Name>Maplewood Supply</Name>
+    <Address>45 Pine Lane</Address>
+    <City>Austin</City>
+    <State>TX</State>
+    <ZIP>78701</ZIP>
+    <Phone>512-555-1001</Phone>
+    <YTD>12500</YTD>
+    <Comment>Reliable source for wood.</Comment>
+    <Contact>Ryan Maple</Contact>
+    <DefaultDiscount>15</DefaultDiscount>
+  </Vendor>
+  <Vendor>
+    <Name>Artisan Clay Co.</Name>
+    <Address>789 Potters Way</Address>
+    <City>Houston</City>
+    <State>TX</State>
+    <ZIP>77002</ZIP>
+    <Phone>713-555-2002</Phone>
+    <YTD>8200</YTD>
+    <Comment>Provides high-quality clay.</Comment>
+    <Contact>Sandra Clay</Contact>
+    <DefaultDiscount>20</DefaultDiscount>
+  </Vendor>
+  <Vendor>
+    <Name>The Candle Shop</Name>
+    <Address>101 Wick Street</Address>
+    <City>Dallas</City>
+    <State>TX</State>
+    <ZIP>75201</ZIP>
+    <Phone>214-555-3003</Phone>
+    <YTD>5600</YTD>
+    <Comment>Supplier for waxes and wicks.</Comment>
+    <Contact>Paul Waxman</Contact>
+    <DefaultDiscount>10</DefaultDiscount>
+  </Vendor>
+  <Vendor>
+    <Name>Stained Glass Solutions</Name>
+    <Address>202 Light Ave</Address>
+    <City>San Antonio</City>
+    <State>TX</State>
+    <ZIP>78205</ZIP>
+    <Phone>210-555-4004</Phone>
+    <YTD>9800</YTD>
+    <Comment>Specializes in various glass types.</Comment>
+    <Contact>Grace Window</Contact>
+    <DefaultDiscount>15</DefaultDiscount>
+  </Vendor>
+  <Vendor>
+    <Name>Yarn Haven</Name>
+    <Address>303 Spool Rd.</Address>
+    <City>Fort Worth</City>
+    <State>TX</State>
+    <ZIP>76102</ZIP>
+    <Phone>817-555-5005</Phone>
+    <YTD>7100</YTD>
+    <Comment>Our go-to for all yarns.</Comment>
+    <Contact>Clara Knit</Contact>
+    <DefaultDiscount>10</DefaultDiscount>
+  </Vendor>
+  <Vendor>
+    <Name>Leather and Hide</Name>
+    <Address>404 Hideaway Dr.</Address>
+    <City>El Paso</City>
+    <State>TX</State>
+    <ZIP>79901</ZIP>
+    <Phone>915-555-6006</Phone>
+    <YTD>11300</YTD>
+    <Comment>Supplies various leather hides.</Comment>
+    <Contact>Leo Tanner</Contact>
+    <DefaultDiscount>20</DefaultDiscount>
+  </Vendor>
+  <Vendor>
+    <Name>Craft Hardware Co.</Name>
+    <Address>505 Bolt Blvd.</Address>
+    <City>Arlington</City>
+    <State>TX</State>
+    <ZIP>76001</ZIP>
+    <Phone>817-555-7007</Phone>
+    <YTD>6900</YTD>
+    <Comment>Hardware supplier.</Comment>
+    <Contact>Mark Bolt</Contact>
+    <DefaultDiscount>15</DefaultDiscount>
+  </Vendor>
+</Vendors>

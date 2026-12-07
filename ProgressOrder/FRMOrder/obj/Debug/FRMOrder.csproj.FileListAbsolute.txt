@@ -50,3 +50,16 @@ C:\Users\andpe\TAMU\Fall2026\ISTM250\Project2\ProgressOrder\FRMOrder\obj\Debug\F
 C:\Users\andpe\TAMU\Fall2026\ISTM250\Project2\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.csproj.CoreCompileInputs.cache
 C:\Users\andpe\TAMU\Fall2026\ISTM250\Project2\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.exe
 C:\Users\andpe\TAMU\Fall2026\ISTM250\Project2\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.pdb
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.csproj.AssemblyReference.cache
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.FRMInventory.resources
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.FRMOrder.resources
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.FRMVendor.resources
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.Properties.Resources.resources
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.csproj.GenerateResource.cache
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.csproj.CoreCompileInputs.cache
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.exe
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\obj\Debug\FRMOrder.pdb
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\bin\Debug\Vendors.xml
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.exe.config
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.exe
+C:\Users\Hieu\source\repos\hopeschneider\FRMOrder\ProgressOrder\FRMOrder\bin\Debug\FRMOrder.pdb

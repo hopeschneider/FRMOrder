@@ -171,20 +171,6 @@ namespace FRMOrder
             lstProductIndexes.Add(intProductIndex);
             lstQuantities.Add(intQuantity);
 
-            // Checks if enough ingredients are available for the entire order
-            if (!InventoryData.HasEnoughInventoryForOrder(
-                lstProductIndexes, lstQuantities))
-            {
-                // Removes the item that exceeds available inventory
-                lstProductIndexes.RemoveAt(lstProductIndexes.Count - 1);
-                lstQuantities.RemoveAt(lstQuantities.Count - 1);
-
-                // Displays an error message
-                MessageBox.Show("Not enough ingredients are available for this order.",
-                                "Inventory Error");
-                return;
-            }
-
             // Retrieve selected product and material text from the comboboxes
             string strProduct = CBXProductType.Text;
             string strMaterial = CBXMaterialDesign.Text;
