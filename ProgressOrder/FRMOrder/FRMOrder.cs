@@ -297,23 +297,33 @@ namespace FRMOrder
         #region Clear and Close Button
 
         /// <summary>
-        /// This button resets the entire order form back to its default, empty state.
+        /// Confirms before resetting the order form to its default state.
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
         private void BTNClearForm_Click(object sender, EventArgs e)
         {
-            ClearForm();
+            DialogResult result = MessageBox.Show("Are you sure you want to clear the form?", "Clear Form", MessageBoxButtons.YesNo, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2);
+
+            if (result == DialogResult.Yes)
+            {
+                ClearForm();
+            }
         }
 
         /// <summary>
-        /// This button closes the form.
+        /// Confirms before closing the order form.
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
         private void BTNClose_Click(object sender, EventArgs e)
         {
-            Close();
+            DialogResult result = MessageBox.Show("Are you sure you want to close the form?", "Close Form",  MessageBoxButtons.YesNo,  MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2);
+
+            if (result == DialogResult.Yes)
+            {
+                Close();
+            }
         }
 
         #endregion
@@ -546,5 +556,7 @@ namespace FRMOrder
             frmVendor.ShowDialog(this);
         }
         #endregion
+
+        
     }
 }

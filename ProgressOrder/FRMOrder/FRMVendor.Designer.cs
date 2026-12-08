@@ -152,7 +152,7 @@
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(176, 25);
             this.label10.TabIndex = 9;
-            this.label10.Text = "Defualt Discount:";
+            this.label10.Text = "Default Discount:";
             // 
             // TXTVendor
             // 
@@ -265,7 +265,7 @@
             // 
             // BTNSave
             // 
-            this.BTNSave.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.BTNSave.DialogResult = System.Windows.Forms.DialogResult.None;
             this.BTNSave.Location = new System.Drawing.Point(426, 527);
             this.BTNSave.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.BTNSave.Name = "BTNSave";

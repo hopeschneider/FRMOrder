@@ -45,7 +45,7 @@ namespace FRMOrder
                 decimal decQuantity = InventoryData.decIngredientInventories[i];
 
                 // Displays the ingredient and quantity in the ListBox
-                LBXInventory.Items.Add(strIngredients.PadRight(20) + decQuantity.ToString().PadLeft(8));
+                LBXInventory.Items.Add(strIngredients.PadRight(20) + decQuantity.ToString().PadLeft(16));
             }
         }
         #endregion

@@ -240,8 +240,8 @@ namespace FRMOrder
             if (HasChanges())
             {
                 //Ask user if they want to save changes
-                DialogResult result = MessageBox.Show("Do you want to save your changes?",
-                                                      "Unsaved Changes", MessageBoxButtons.YesNoCancel);
+
+                DialogResult result = MessageBox.Show("Do you want to save your changes?", "Unsaved Changes", MessageBoxButtons.YesNoCancel);
 
                 //Valiates and saves the changes
                 if (result == DialogResult.Yes)
@@ -294,6 +294,8 @@ namespace FRMOrder
         }
 
         #endregion
+
+        
     }
 
 }

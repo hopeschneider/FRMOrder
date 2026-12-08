@@ -34,7 +34,7 @@
         <YTD>5600</YTD>
         <Comment>Supplier for waxes and wicks.</Comment>
         <Contact>Paul Waxman</Contact>
-        <DefaultDiscount>10</DefaultDiscount>
+        <DefaultDiscount>15</DefaultDiscount>
     </Vendor>
     <Vendor>
         <Name>Stained Glass Solutions</Name>
@@ -79,7 +79,7 @@
         <State>TX</State>
         <ZIP>76001</ZIP>
         <Phone>817-555-7007</Phone>
-        <YTD>6900</YTD>
+        <YTD>7000</YTD>
         <Comment>Hardware supplier.</Comment>
         <Contact>Mark Bolt</Contact>
         <DefaultDiscount>15</DefaultDiscount>
