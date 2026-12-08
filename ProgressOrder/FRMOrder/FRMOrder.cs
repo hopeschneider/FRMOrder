@@ -8,6 +8,8 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+//ALL OF US completed our student evaluations!
+
 //AUTHORS: Hope Schneider, Krishita Madhekar, Kiet Nguyen, Andrea Perez
 //COURSE: ISTM 250.501
 //FORM: FRMOrder
