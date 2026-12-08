@@ -108,7 +108,7 @@ namespace FRMOrder
             //Displays validation erros in a single message box
             if (strMessage != "")
             {
-                MessageBox.Show(strMessage);
+                MessageBox.Show(strMessage, "Entry Error");
                 return false;
             }
             return true;
@@ -240,8 +240,8 @@ namespace FRMOrder
             if (HasChanges())
             {
                 //Ask user if they want to save changes
-                DialogResult result = MessageBox.Show("Unsaved Changes",
-                                                      "Do you want to save your changes?", MessageBoxButtons.YesNoCancel);
+                DialogResult result = MessageBox.Show("Do you want to save your changes?",
+                                                      "Unsaved Changes", MessageBoxButtons.YesNoCancel);
 
                 //Valiates and saves the changes
                 if (result == DialogResult.Yes)
@@ -249,21 +249,21 @@ namespace FRMOrder
                     if (IsValidData())
                     {
                         SaveVendor(); //Changes saved
+                        return true;
                     }
                     else
                     {
                         return false; //Changes not saved 
                     }
                 }
-
-                    //Cancels the close operation if the user selects Cancel
-                    if (result == DialogResult.Cancel)
-                    {
-                        return false; //Changes not saved
-                    }
+                //Cancels the close operation if the user selects Cancel
+                else if (result == DialogResult.Cancel)
+                {
+                    return false; //Changes not saved
                 }
-                return true; //Changes saved
             }
+            return true; // Changges saved
+        }
 
         #endregion
 
@@ -277,6 +277,20 @@ namespace FRMOrder
         private void BTNClose_Click(object sender, EventArgs e)
         {
             Close(); //Closes the form
+        }
+
+        /// <summary>
+        /// Intercepts form closing events to prompt for unsaved changes before allowing the form to close. 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
+        private void FRMVendor_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            //Checks for any unsaved changes before closing the form
+            if (!CheckedChanges())
+            {
+                e.Cancel = true; //Cancels the close operation
+            }
         }
 
         #endregion
